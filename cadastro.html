@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styleCadastro.css" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <title>Pagina inicial</title>
+  </head>
+  <body>
+    <header>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="cadastro.html">cadastro</a></li>
+        <li><a href="listas.html">listas</a></li>
+      </ul>
+      <img
+        src="imagens/xbox_controle.jpg"
+        alt="controle xbox"
+        class="xboximage"
+      />
+    </header>
+    <main>
+      <section class="cadastro">
+        <h1>Cadastro de produtos:</h1>
+        <br>
+        <fieldset class="caixaCadastro">
+          <form class="formulario">
+            <div class="campo">
+              <label for="produto">Nome do Produto:</label>
+              <input
+                type="text"
+                id="produto"
+                name="nome"
+                placeholder="Nome do Produto"
+                required
+              />
+            </div>
+            <br>
+            <div class="campo">
+              <label for="preço">valor em R$:</label>
+              <input
+                type="number"
+                id="preço"
+                name="nome"
+                step="0.01"
+                min="0"
+                placeholder="0,00"
+                required
+              />
+            </div>
+            <br>
+            <div class="campo">
+              <label for="estoque">Quantidade em estoque:</label>
+              <input
+                type="number"
+                id="estoque"
+                name="nome"
+                step="1"
+                min="0"
+                placeholder="0"
+                required
+              />
+            </div>
+            <br>
+            <div class="campo">
+              <label for="caixa">Marque se estiver em promoção promoção</label>
+              <input type="checkbox" id="caixa" />
+            </div>
+            <br>
+            <div class="categoria">
+              <label for="categtoria">Selecione a categoria do produto</label>
+              <select name="categoria" id="categoria" required>
+                <option value="">console</option>
+                <option value="">game</option>
+                <option value="">controle</option>
+                <option value="">webcam</option>
+              </select>
+            </div>
+            <br>
+            <button type="submit">Enviar inscrição > </button>
+          </form>
+        </fieldset>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 Loja Gamer. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
